@@ -1,0 +1,273 @@
+index.html
+``html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бизнес и финансы</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #2563eb);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    nav {
+      background: #111827;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      color: #2563eb;
+    }
+
+    .ai-box {
+      background: #ffffff;
+      border-left: 6px solid #2563eb;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .chatbot {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 320px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      overflow: hidden;
+      border: 1px solid #ddd;
+    }
+
+    .chat-header {
+      background: #2563eb;
+      color: white;
+      padding: 15px;
+      font-weight: bold;
+    }
+
+    .chat-body {
+      padding: 15px;
+      height: 220px;
+      overflow-y: auto;
+      font-size: 14px;
+    }
+
+    .message {
+      margin-bottom: 10px;
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    .bot {
+      background: #e0ecff;
+    }
+
+    .user {
+      background: #dcfce7;
+      text-align: right;
+    }
+
+    .chat-input {
+      display: flex;
+      border-top: 1px solid #ddd;
+    }
+
+    .chat-input input {
+      flex: 1;
+      border: none;
+      padding: 12px;
+      outline: none;
+    }
+
+    .chat-input button {
+      border: none;
+      background: #2563eb;
+      color: white;
+      padding: 12px 15px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Бизнес и финансы</h1>
+    <p>Информационный сайт о современных финансах, предпринимательстве и применении искусственного интеллекта в бизнесе.</p>
+  </header>
+
+  <nav>
+    <a href="#about">О сайте</a>
+    <a href="#business">Бизнес</a>
+    <a href="#finance">Финансы</a>
+    <a href="#ai">AI-компоненты</a>
+  </nav>
+
+  <section id="about">
+    <h2>О сайте</h2>
+    <p>
+      Этот сайт создан в рамках зачётной работы по ИКТ. 
+      Он демонстрирует использование HTML, CSS и простого AI-компонента в виде чат-бота.
+    </p>
+  </section>
+
+  <section id="business">
+    <h2>Основы бизнеса</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Предпринимательство</h3>
+        <p>Бизнес начинается с идеи, анализа рынка и создания продукта или услуги.</p>
+      </div>
+      <div class="card">
+        <h3>Маркетинг</h3>
+        <p>Маркетинг помогает находить клиентов и продвигать товары на рынке.</p>
+      </div>
+      <div class="card">
+        <h3>Управление</h3>
+        <p>Успешный бизнес требует планирования, контроля и грамотного распределения ресурсов.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="finance">
+    <h2>Финансы</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Бюджет</h3>
+        <p>Финансовый бюджет помогает контролировать доходы и расходы.</p>
+      </div>
+      <div class="card">
+        <h3>Инвестиции</h3>
+        <p>Инвестиции позволяют увеличить капитал, но требуют анализа рисков.</p>
+      </div>
+      <div class="card">
+        <h3>Финансовая грамотность</h3>
+        <p>Финансовая грамотность помогает принимать правильные экономические решения.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai">
+    <h2>AI-компоненты на сайте</h2>
+    <div class="ai-box">
+      <p>
+        На сайте используется демонстрационный AI-чат-бот. 
+        Он может отвечать на простые вопросы о бизнесе, финансах и искусственном интеллекте.
+      </p>
+      <p>
+        В реальном проекте такого бота можно подключить через сервисы Chatbase, Botpress, Dialogflow или OpenAI API.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 | Зачётная работа по ИКТ | Бизнес и финансы</p>
+  </footer>
+
+  <div class="chatbot">
+    <div class="chat-header">AI-бот консультант</div>
+    <div class="chat-body" id="chatBody">
+      <div class="message bot">Здравствуйте! Я AI-бот. Задайте вопрос о бизнесе или финансах.</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Введите вопрос..." />
+      <button onclick="sendMessage()">▶</button>
+    </div>
+  </div>
+
+  <script>
+    function sendMessage() {
+      const input = document.getElementById("userInput");
+      const chatBody = document.getElementById("chatBody");
+      const text = input.value.trim();
+
+      if (text === "") return;
+
+      const userMessage = document.createElement("div");
+      userMessage.className = "message user";
+      userMessage.textContent = text;
+      chatBody.appendChild(userMessage);
+
+      const botMessage = document.createElement("div");
+      botMessage.className = "message bot";
+
+      const lowerText = text.toLowerCase();
+
+      if (lowerText.includes("бизнес")) {
+        botMessage.textContent = "Бизнес — это деятельность, направленная на получение прибыли через товары или услуги.";
+      } else if (lowerText.includes("финанс")) {
+        botMessage.textContent = "Финансы помогают управлять деньгами, бюджетом, доходами и расходами.";
+      } else if (lowerText.includes("инвести")) {
+        botMessage.textContent = "Инвестиции — это вложение денег с целью получения прибыли в будущем.";
+      } else if (lowerText.includes("ai") || lowerText.includes("ии") || lowerText.includes("искусственный интеллект")) {
+        botMessage.textContent = "AI помогает бизнесу анализировать данные, автоматизировать процессы и общаться с клиентами.";
+      } else {
+        botMessage.textContent = "Я пока демонстрационный бот. Спросите меня о бизнесе, финансах, инвестициях или AI.";
+      }
+
+      chatBody.appendChild(botMessage);
+      input.value = "";
+      chatBody.scrollTop = chatBody.scrollHeight;
+    }
+  </script>
+
+</body>
+</html>
+``
